@@ -8,7 +8,7 @@ export default function Projects() {
       className="py-16 border-t border-stone-800/80 scroll-mt-16"
     >
       <div className="mb-10">
-        <h2 className="text-xs font-mono text-orange-400 uppercase tracking-widest mb-2">
+        <h2 className="text-xs font-mono text-amber-400 uppercase tracking-widest mb-2">
           // 02. Featured Work
         </h2>
         <h3 className="text-2xl sm:text-3xl font-bold text-stone-100">
@@ -32,7 +32,7 @@ export default function Projects() {
 
               {/* Address Bar */}
               <div className="flex-1 max-w-sm mx-auto bg-stone-900/90 border border-stone-800 text-stone-400 text-xs font-mono px-3 py-1 rounded-md text-center flex items-center justify-center gap-1.5 truncate">
-                <span className="text-orange-400 text-[10px]">https://</span>
+                <span className="text-amber-400 text-[10px]">https://</span>
                 {project.browserUrl}
               </div>
 
@@ -40,7 +40,7 @@ export default function Projects() {
               <div className="flex items-center gap-2">
                 <a
                   href={project.githubUrl}
-                  className="p-1.5 text-stone-400 hover:text-orange-300 hover:bg-stone-850 rounded transition-colors"
+                  className="p-1.5 text-stone-400 hover:text-amber-300 hover:bg-stone-850 rounded transition-colors"
                   aria-label="View Source Code"
                   title="Source Code"
                 >
@@ -48,7 +48,7 @@ export default function Projects() {
                 </a>
                 <a
                   href={project.liveUrl}
-                  className="p-1.5 text-stone-400 hover:text-orange-300 hover:bg-stone-850 rounded transition-colors"
+                  className="p-1.5 text-stone-400 hover:text-amber-300 hover:bg-stone-850 rounded transition-colors"
                   aria-label="View Live Project"
                   title="Live Demo"
                 >
@@ -75,7 +75,7 @@ export default function Projects() {
                       className={`text-[10px] font-mono ${
                         stat.badgeStyle === "emerald"
                           ? "text-emerald-400"
-                          : "text-orange-300/90"
+                          : "text-amber-300/90"
                       }`}
                     >
                       {stat.badge}
@@ -89,7 +89,7 @@ export default function Projects() {
             <div className="p-6 sm:p-8">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
                 <div>
-                  <span className="inline-block text-xs font-mono text-orange-400/90 uppercase tracking-wider mb-1">
+                  <span className="inline-block text-xs font-mono text-amber-400/90 uppercase tracking-wider mb-1">
                     {project.tagline}
                   </span>
                   <h4 className="text-2xl font-bold text-stone-100">
@@ -110,13 +110,13 @@ export default function Projects() {
                     className="flex items-start gap-3 text-sm text-stone-300"
                   >
                     <FiCheckCircle
-                      className="text-orange-400 shrink-0 mt-0.5"
+                      className="text-amber-400 shrink-0 mt-0.5"
                       size={16}
                     />
                     <span>
                       {h.beforeText}
                       {h.codeHighlight && (
-                        <code className="text-orange-300 bg-stone-950 px-1.5 py-0.5 rounded text-xs border border-stone-800">
+                        <code className="text-amber-300 bg-stone-950 px-1.5 py-0.5 rounded text-xs border border-stone-800">
                           {h.codeHighlight}
                         </code>
                       )}
@@ -131,7 +131,7 @@ export default function Projects() {
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-3 py-1 bg-stone-950 rounded-full text-orange-300/90 border border-stone-800/80"
+                    className="px-3 py-1 bg-stone-950 rounded-full text-amber-300/90 border border-stone-800/80"
                   >
                     {tag}
                   </span>
@@ -144,4 +144,3 @@ export default function Projects() {
     </section>
   );
 }
-

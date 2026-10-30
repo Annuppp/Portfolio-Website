@@ -5,19 +5,19 @@ export default function TechStack() {
   const getCategoryIcon = (iconType) => {
     switch (iconType) {
       case "code":
-        return <FiCode className="text-orange-400" size={18} />;
+        return <FiCode className="text-amber-400" size={18} />;
       case "server":
-        return <FiServer className="text-orange-400" size={18} />;
+        return <FiServer className="text-amber-400" size={18} />;
       case "terminal":
       default:
-        return <FiTerminal className="text-orange-400" size={18} />;
+        return <FiTerminal className="text-amber-400" size={18} />;
     }
   };
 
   return (
     <section id="stack" className="py-16 scroll-mt-16">
       <div className="mb-10">
-        <h2 className="text-xs font-mono text-orange-400 uppercase tracking-widest mb-2">
+        <h2 className="text-xs font-mono text-amber-400 uppercase tracking-widest mb-2">
           // 01. Environment
         </h2>
         <h3 className="text-2xl sm:text-3xl font-bold text-stone-100">
@@ -42,7 +42,7 @@ export default function TechStack() {
                 {cat.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-2.5 py-1 text-xs font-mono bg-stone-950/80 text-stone-300 rounded border border-stone-800/80 hover:border-orange-800/40 hover:text-orange-200 transition-colors"
+                    className="px-2.5 py-1 text-xs font-mono bg-stone-950/80 text-stone-300 rounded border border-stone-800/80 hover:border-amber-800/40 hover:text-amber-200 transition-colors"
                   >
                     {skill}
                   </span>
@@ -55,4 +55,3 @@ export default function TechStack() {
     </section>
   );
 }
-

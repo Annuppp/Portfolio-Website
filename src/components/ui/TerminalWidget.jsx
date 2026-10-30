@@ -49,7 +49,7 @@ export default function TerminalWidget() {
             onClick={() => setActiveTab("terminal")}
             className={`px-2 py-0.5 rounded transition-colors ${
               activeTab === "terminal"
-                ? "bg-stone-800 text-orange-300"
+                ? "bg-stone-800 text-amber-300"
                 : "hover:text-stone-200"
             }`}
           >
@@ -59,7 +59,7 @@ export default function TerminalWidget() {
             onClick={() => setActiveTab("telemetry")}
             className={`px-2 py-0.5 rounded transition-colors ${
               activeTab === "telemetry"
-                ? "bg-stone-800 text-orange-300"
+                ? "bg-stone-800 text-amber-300"
                 : "hover:text-stone-200"
             }`}
           >
@@ -79,8 +79,8 @@ export default function TerminalWidget() {
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
               MongoDB cluster connected [12ms]
             </div>
-            <div className="text-orange-300/90 flex items-center gap-1.5">
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-orange-400"></span>
+            <div className="text-amber-300/90 flex items-center gap-1.5">
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-amber-400"></span>
               Express server active on port :8080
             </div>
             <div className="text-stone-400">
@@ -109,11 +109,11 @@ export default function TerminalWidget() {
           <div className="space-y-3">
             <div className="flex justify-between items-center text-stone-300">
               <span>Server Engine:</span>
-              <span className="text-orange-300">Node v20 LTS</span>
+              <span className="text-amber-300">Node v20 LTS</span>
             </div>
             <div className="flex justify-between items-center text-stone-300">
               <span>Database Engine:</span>
-              <span className="text-orange-300">MongoDB / MySQL</span>
+              <span className="text-amber-300">MongoDB / MySQL</span>
             </div>
             <div className="flex justify-between items-center text-stone-300">
               <span>Security Headers:</span>
@@ -121,7 +121,7 @@ export default function TerminalWidget() {
             </div>
             <div className="flex justify-between items-center text-stone-300">
               <span>File Pipeline:</span>
-              <span className="text-orange-300">Multer Streaming</span>
+              <span className="text-amber-300">Multer Streaming</span>
             </div>
           </div>
         )}
@@ -132,7 +132,7 @@ export default function TerminalWidget() {
           <button
             onClick={handlePing}
             disabled={isPinging}
-            className="px-2.5 py-1 rounded bg-stone-800 hover:bg-stone-750 text-orange-300 hover:text-orange-200 border border-stone-700/60 transition-all text-[11px] font-mono flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+            className="px-2.5 py-1 rounded bg-stone-800 hover:bg-stone-750 text-amber-300 hover:text-amber-200 border border-stone-700/60 transition-all text-[11px] font-mono flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
           >
             <FiActivity
               size={12}
@@ -145,4 +145,3 @@ export default function TerminalWidget() {
     </div>
   );
 }
-

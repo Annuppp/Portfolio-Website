@@ -11,7 +11,7 @@ export default function Footer() {
         </p>
         <a
           href="#about"
-          className="hover:text-orange-300 transition-colors flex items-center gap-1"
+          className="hover:text-amber-300 transition-colors flex items-center gap-1"
         >
           Back to top ↑
         </a>
@@ -19,4 +19,3 @@ export default function Footer() {
     </footer>
   );
 }
-

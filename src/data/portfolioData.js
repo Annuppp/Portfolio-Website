@@ -25,11 +25,31 @@ export const navLinks = [
   { label: "// 04. contact", href: "#contact" },
 ];
 
-export const metricsData = [
-  { label: "MERN Stack", value: "Production Core", iconType: "layers" },
-  { label: "API Latency", value: "< 45ms Avg", iconType: "activity" },
-  { label: "Security", value: "HTTP-Only & JWT", iconType: "cpu" },
-  { label: "Architecture", value: "Stateless REST", iconType: "globe" },
+export const quickFacts = [
+  {
+    label: "Specialization",
+    value: "MERN Stack Developer",
+    detail: "Node • React • MongoDB",
+    iconType: "code",
+  },
+  {
+    label: "Experience",
+    value: "Intern @ E-Prabidhi",
+    detail: "Full-Stack Engineering",
+    iconType: "briefcase",
+  },
+  {
+    label: "Location",
+    value: "Nepal",
+    detail: "Available Worldwide (Remote)",
+    iconType: "mapPin",
+  },
+  {
+    label: "Seeking",
+    value: "Full-Time & Freelance",
+    detail: "Open for Opportunities",
+    iconType: "compass",
+  },
 ];
 
 export const techCategories = [
@@ -128,4 +148,3 @@ export const projectsData = [
     ],
   },
 ];
-

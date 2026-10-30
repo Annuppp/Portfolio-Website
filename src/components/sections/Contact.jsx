@@ -8,7 +8,7 @@ export default function Contact({ copied, onCopyEmail }) {
       className="py-20 border-t border-stone-800/80 scroll-mt-16"
     >
       <div className="bg-gradient-to-b from-stone-900/60 to-stone-900/20 border border-stone-800/90 rounded-2xl p-8 sm:p-12 text-center backdrop-blur-sm">
-        <h2 className="text-xs font-mono text-orange-400 uppercase tracking-widest mb-3">
+        <h2 className="text-xs font-mono text-amber-400 uppercase tracking-widest mb-3">
           // 03. What&apos;s Next
         </h2>
         <h3 className="text-3xl sm:text-4xl font-bold text-stone-100 mb-4 tracking-tight">
@@ -21,7 +21,7 @@ export default function Contact({ copied, onCopyEmail }) {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
             href={`mailto:${personalInfo.email}`}
-            className="w-full sm:w-auto bg-orange-400 hover:bg-orange-300 text-stone-950 font-semibold px-8 py-3.5 rounded-lg font-mono text-sm transition-all hover:shadow-[0_0_25px_rgba(251,146,60,0.3)] flex items-center justify-center gap-2"
+            className="w-full sm:w-auto bg-amber-300 hover:bg-amber-200 text-stone-950 font-semibold px-8 py-3.5 rounded-lg font-mono text-sm transition-all hover:shadow-[0_0_25px_rgba(251,191,36,0.25)] flex items-center justify-center gap-2"
           >
             <FiMail size={18} /> Say Hello
           </a>
@@ -45,4 +45,3 @@ export default function Contact({ copied, onCopyEmail }) {
     </section>
   );
 }
-
